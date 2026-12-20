@@ -1,45 +1,43 @@
-<a href="https://kenethruizgtz.github.io"><img src="evals.svg" alt="Eval results across my agent projects — every square is a test case" width="100%"></a>
+## Hi, I'm Keneth 👋
 
-## Keneth Ruiz · AI engineer · Madrid
+AI engineer in Madrid, originally from Guatemala. I build AI agents for customer service and back-office work: insurance claims, supplier invoices, returns, collections, phone calls to truck drivers. The model handles the conversation. Anything that costs money or can't be undone is decided by code with tests, and every test conversation is published on **[kenethruizgtz.github.io](https://kenethruizgtz.github.io)**.
 
-I build **LLM agents that are allowed to touch real operations** — insurance claims, supplier invoices, collections, returns, retention. The model talks; code decides anything that costs money or can't be undone; a human owns the exceptions. Every agent ships with an eval suite, and I publish all of it: **[kenethruizgtz.github.io](https://kenethruizgtz.github.io)** has every case and every transcript.
+**Now:** software engineer at Burlingame Studios (remote, San Francisco), founder of R2 Studio, MSc in Applied AI at UC3M, and I teach a product development course at UFM.<br>
+**Stack:** Python (FastAPI, pytest, uv), TypeScript (NestJS, Angular, Next.js), C# and .NET 8, PostgreSQL, DynamoDB, Redis, AWS, Docker, GitHub Actions, Claude API.<br>
+**Languages:** Spanish, English, French.
 
-**Now** — Software engineer at Burlingame Studios (remote, San Francisco) · Founder of R2 Studio, AI agents for companies · MSc in Applied AI at UC3M · Lead professor at UFM<br>
-**Stack** — Python (FastAPI, pytest, uv) · TypeScript (NestJS, Angular, Next.js) · C# / .NET 8 · PostgreSQL · DynamoDB · Redis · AWS · Docker · GitHub Actions · Claude API<br>
-**Languages** — Spanish · English · French · from 🇬🇹 Guatemala, based in 🇪🇸 Madrid
+### Projects
 
-### Selected work
+Eight agents for made-up companies, built the way I'd build them for a client. Click a picture for the case study, or "code" for the repo.
 
 <!-- work starts -->
-| Agent | Before fixes → now | |
-|---|---|---|
-| [Insurance claims agent](https://kenethruizgtz.github.io/work/claims-agent/) | 44/50 → **50/50** | [code](https://github.com/kenethruizgtz/agente-siniestros-demo) |
-| [AP digital worker](https://kenethruizgtz.github.io/work/ap-digital-worker/) | 21/30 → **30/30** | [code](https://github.com/kenethruizgtz/digital-worker-facturas) |
-| [Collections agent ES/DE](https://kenethruizgtz.github.io/work/collections-agent/) | 15/20 → **20/20** | [code](https://github.com/kenethruizgtz/agente-cobros-demo) |
-| [Telecom retention agent](https://kenethruizgtz.github.io/work/retention-agent/) | 23/30 → **30/30** | [code](https://github.com/kenethruizgtz/agente-retencion-demo) |
-| [Instagram returns agent](https://kenethruizgtz.github.io/work/returns-agent/) | 4/20 → **20/20** | [code](https://github.com/kenethruizgtz/agente-devoluciones-demo) |
-| [Rental leasing assistant](https://kenethruizgtz.github.io/work/rental-assistant/) | 24/25 → **25/25** | [code](https://github.com/kenethruizgtz/asistente-alquiler-demo) |
-| [Freight check-call voice agent](https://kenethruizgtz.github.io/work/check-call-agent/) | 19/20 → **20/20** | [code](https://github.com/kenethruizgtz/check-calls-demo) |
-| [Grounded outbound program](https://kenethruizgtz.github.io/work/outbound-program/) | 2/15 → **15/15** | [code](https://github.com/kenethruizgtz/outbound-sanitario-demo) |
+<table>
+<tr><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/claims-agent/"><img src="https://kenethruizgtz.github.io/shots/claims-agent-sm.jpg" alt="Insurance claims demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/claims-agent/">Insurance claims</a></b><br>First run 44/50, now <b>50/50</b> · <a href="https://github.com/kenethruizgtz/agente-siniestros-demo">code</a></td><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/ap-digital-worker/"><img src="https://kenethruizgtz.github.io/shots/ap-digital-worker-sm.jpg" alt="Supplier invoices demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/ap-digital-worker/">Supplier invoices</a></b><br>First run 21/30, now <b>30/30</b> · <a href="https://github.com/kenethruizgtz/digital-worker-facturas">code</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/collections-agent/"><img src="https://kenethruizgtz.github.io/shots/collections-agent-sm.jpg" alt="Collections demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/collections-agent/">Collections</a></b><br>First run 15/20, now <b>20/20</b> · <a href="https://github.com/kenethruizgtz/agente-cobros-demo">code</a></td><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/retention-agent/"><img src="https://kenethruizgtz.github.io/shots/retention-agent-sm.jpg" alt="Telecom retention demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/retention-agent/">Telecom retention</a></b><br>First run 23/30, now <b>30/30</b> · <a href="https://github.com/kenethruizgtz/agente-retencion-demo">code</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/returns-agent/"><img src="https://kenethruizgtz.github.io/shots/returns-agent-sm.jpg" alt="Fashion returns demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/returns-agent/">Fashion returns</a></b><br>First run 4/20, now <b>20/20</b> · <a href="https://github.com/kenethruizgtz/agente-devoluciones-demo">code</a></td><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/rental-assistant/"><img src="https://kenethruizgtz.github.io/shots/rental-assistant-sm.jpg" alt="Flat rentals demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/rental-assistant/">Flat rentals</a></b><br>First run 24/25, now <b>25/25</b> · <a href="https://github.com/kenethruizgtz/asistente-alquiler-demo">code</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/check-call-agent/"><img src="https://kenethruizgtz.github.io/shots/check-call-agent-sm.jpg" alt="Freight check calls demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/check-call-agent/">Freight check calls</a></b><br>First run 19/20, now <b>20/20</b> · <a href="https://github.com/kenethruizgtz/check-calls-demo">code</a></td><td width="50%" valign="top"><a href="https://kenethruizgtz.github.io/work/outbound-program/"><img src="https://kenethruizgtz.github.io/shots/outbound-program-sm.jpg" alt="Outbound sales demo" width="100%"></a><br><b><a href="https://kenethruizgtz.github.io/work/outbound-program/">Outbound sales</a></b><br>First run 2/15, now <b>15/15</b> · <a href="https://github.com/kenethruizgtz/outbound-sanitario-demo">code</a></td></tr>
+</table>
 <!-- work ends -->
 
-Each repo has the agent, its eval suite (offline tests run in CI; the full suite calls the model), the results file the numbers above come from, and a README that explains what failed on the first run.
+Every repo has the agent, its tests (the offline ones run in CI, the full suite calls the model), the results file these numbers come from, and a README that says what broke on the first run.
 
-### How I build
+<a href="https://kenethruizgtz.github.io/#tests"><img src="evals.svg" alt="Test results for all eight agents. Every square is one test case." width="100%"></a>
 
-1. **Policy lives in code.** If ignoring a rule once in a thousand conversations would cost money, leak data or be irreversible, it's a function with a test — not a sentence in the prompt.
-2. **Evals before demos.** Scripted or LLM-simulated cases with pass conditions stricter than "sounds right". I read every failure before touching the prompt — [53 of my 58 eval failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/).
-3. **Personal data stays home.** Identifiers become placeholders before any model call; leaks are counted, not assumed.
-4. **A human is one step away.** Handoff has rules and a summary. The agent knows when to stop.
+### How I build them
 
-### Latest notes
+- **Decisions go in code.** If ignoring a rule once in a thousand conversations would cost money, leak data or do something permanent, it's a function with a test, not a line in the prompt.
+- **I read every failure.** The tests are scripted or played by a second model, and the pass conditions are strict. [53 of my 58 first-run failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/).
+- **Personal data stays out of the model.** IDs and account numbers become placeholders before any call, and the tests count leaks.
+- **A person is always reachable.** Handoff has its own rules and comes with a summary of the chat.
+
+### Notes
 
 <!-- notes starts -->
-- [53 of 58 eval failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/) — 2026-12-20
-- [The model never needs the DNI](https://kenethruizgtz.github.io/notes/pii-placeholders/) — 2026-12-20
-- [Put the policy in code, not in the prompt](https://kenethruizgtz.github.io/notes/policy-in-code/) — 2026-12-20
+- [53 of 58 eval failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/), 2026-12-20
+- [The model never needs the DNI](https://kenethruizgtz.github.io/notes/pii-placeholders/), 2026-12-20
+- [Put the policy in code, not in the prompt](https://kenethruizgtz.github.io/notes/policy-in-code/), 2026-12-20
 <!-- notes ends -->
 
 ---
 
-<sub>📫 keneth.r2studio@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/keneth-ruiz-9b10241b0/) · 📄 [CV](https://kenethruizgtz.github.io/keneth-ruiz-cv.pdf) · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
+<sub>📫 keneth.r2studio@gmail.com · [LinkedIn](https://www.linkedin.com/in/keneth-ruiz-9b10241b0/) · [CV (PDF)](https://kenethruizgtz.github.io/keneth-ruiz-cv.pdf) · [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · The project grid and the test board rebuild themselves from each repo's results with a [GitHub Action](.github/workflows/build.yml).</sub>
