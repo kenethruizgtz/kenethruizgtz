@@ -1,22 +1,45 @@
-### Hi, I'm Keneth 👋
+<a href="https://kenethruizgtz.github.io"><img src="evals.svg" alt="Eval results across my agent projects — every square is a test case" width="100%"></a>
 
-I build **LLM agents that are allowed to touch real operations**: insurance claims, collections, supplier invoices, returns, retention. My rules: business policy lives in code, every agent ships with an eval set, personal data never reaches the model in clear text, and a human is always one step away.
+## Keneth Ruiz · AI engineer · Madrid
 
-- 🔭 **Now:** Master's in Applied AI at UC3M (Madrid) · Software engineer at BGame Studios
-- 🧪 **How I work:** evals first, structured outputs, guardrails in code, cost and latency measured per conversation
-- 🛠️ **Stack:** Python (FastAPI, pytest, uv) · TypeScript (Node, Fastify, Next.js) · Postgres + pgvector · Redis / BullMQ · Claude API · Docker · GitHub Actions
-- 🌎 From 🇬🇹 Guatemala, based in 🇪🇸 Madrid · Spanish / English
+I build **LLM agents that are allowed to touch real operations** — insurance claims, supplier invoices, collections, returns, retention. The model talks; code decides anything that costs money or can't be undone; a human owns the exceptions. Every agent ships with an eval suite, and I publish all of it: **[kenethruizgtz.github.io](https://kenethruizgtz.github.io)** has every case and every transcript.
 
-#### Selected work
+**Now** — Master's in Applied AI at UC3M · Software engineer at BGame Studios
+**Stack** — Python (FastAPI, pytest, uv) · TypeScript (Node, Fastify, Next.js) · Postgres + pgvector · Redis / BullMQ · Claude API · Docker · GitHub Actions
+**Languages** — Spanish · English · from 🇬🇹 Guatemala, based in 🇪🇸 Madrid
 
-| Project | What it shows | Result |
+### Selected work
+
+<!-- work starts -->
+| Agent | Before fixes → now | |
 |---|---|---|
-| [**Insurance claims agent**](https://github.com/kenethruizgtz/agente-siniestros-demo) | Router + tool-using specialists, rule-based human handoff, PII masking, GDPR / EU AI Act notes | 50/50 evals · 0 PII leaks · ~$0.04 per conversation |
-| [**AP digital worker**](https://github.com/kenethruizgtz/digital-worker-facturas) | Invoice extraction with Claude, 3-way match against PO and goods received, rule-based escalation | 30/30 decisions · 0 wrong approvals |
-| [**Collections agent**](https://github.com/kenethruizgtz/agente-cobros-demo) | Extraction of ES/DE invoices, bank reconciliation in code, reminder drafts | 140/140 fields · 20/20 statuses |
-| [**Retention agent**](https://github.com/kenethruizgtz/agente-retencion-demo) | Commercial policy enforced in code, LLM-simulated customers | 30/30 evals · 0 off-policy offers |
-| [**Freight check-call voice agent**](https://github.com/kenethruizgtz/check-calls-demo) | Browser voice agent, structured call records, rule-based escalation | 20/20 simulated calls |
+| [Insurance claims agent](https://kenethruizgtz.github.io/work/claims-agent/) | 44/50 → **50/50** | [code](https://github.com/kenethruizgtz/agente-siniestros-demo) |
+| [AP digital worker](https://kenethruizgtz.github.io/work/ap-digital-worker/) | 21/30 → **30/30** | [code](https://github.com/kenethruizgtz/digital-worker-facturas) |
+| [Collections agent ES/DE](https://kenethruizgtz.github.io/work/collections-agent/) | 15/20 → **20/20** | [code](https://github.com/kenethruizgtz/agente-cobros-demo) |
+| [Telecom retention agent](https://kenethruizgtz.github.io/work/retention-agent/) | 23/30 → **30/30** | [code](https://github.com/kenethruizgtz/agente-retencion-demo) |
+| [Instagram returns agent](https://kenethruizgtz.github.io/work/returns-agent/) | 4/20 → **20/20** | [code](https://github.com/kenethruizgtz/agente-devoluciones-demo) |
+| [Rental leasing assistant](https://kenethruizgtz.github.io/work/rental-assistant/) | 24/25 → **25/25** | [code](https://github.com/kenethruizgtz/asistente-alquiler-demo) |
+| [Freight check-call voice agent](https://kenethruizgtz.github.io/work/check-call-agent/) | 19/20 → **20/20** | [code](https://github.com/kenethruizgtz/check-calls-demo) |
+| [Grounded outbound program](https://kenethruizgtz.github.io/work/outbound-program/) | 2/15 → **15/15** | [code](https://github.com/kenethruizgtz/outbound-sanitario-demo) |
+<!-- work ends -->
 
-#### Contact
+Each repo has the agent, its eval suite (offline tests run in CI; the full suite calls the model), the results file the numbers above come from, and a README that explains what failed on the first run.
 
-kenethruizgtz@gmail.com
+### How I build
+
+1. **Policy lives in code.** If ignoring a rule once in a thousand conversations would cost money, leak data or be irreversible, it's a function with a test — not a sentence in the prompt.
+2. **Evals before demos.** Scripted or LLM-simulated cases with pass conditions stricter than "sounds right". I read every failure before touching the prompt — [53 of my 58 eval failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/).
+3. **Personal data stays home.** Identifiers become placeholders before any model call; leaks are counted, not assumed.
+4. **A human is one step away.** Handoff has rules and a summary. The agent knows when to stop.
+
+### Latest notes
+
+<!-- notes starts -->
+- [The model never needs the DNI](https://kenethruizgtz.github.io/notes/pii-placeholders/) — 2026-12-19
+- [Half my failing evals were my fault](https://kenethruizgtz.github.io/notes/fix-the-test/) — 2026-12-18
+- [Put the policy in code, not in the prompt](https://kenethruizgtz.github.io/notes/policy-in-code/) — 2026-12-16
+<!-- notes ends -->
+
+---
+
+<sub>📫 keneth.r2studio@gmail.com · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
