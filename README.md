@@ -4,9 +4,9 @@
 
 I build **LLM agents that are allowed to touch real operations** — insurance claims, supplier invoices, collections, returns, retention. The model talks; code decides anything that costs money or can't be undone; a human owns the exceptions. Every agent ships with an eval suite, and I publish all of it: **[kenethruizgtz.github.io](https://kenethruizgtz.github.io)** has every case and every transcript.
 
-**Now** — Master's in Applied AI at UC3M · Software engineer at BGame Studios<br>
-**Stack** — Python (FastAPI, pytest, uv) · TypeScript (Node, Fastify, Next.js) · Postgres + pgvector · Redis / BullMQ · Claude API · Docker · GitHub Actions<br>
-**Languages** — Spanish · English · from 🇬🇹 Guatemala, based in 🇪🇸 Madrid
+**Now** — Software engineer at Burlingame Studios (remote, San Francisco) · Founder of R2 Studio, AI agents for companies · MSc in Applied AI at UC3M · Lead professor at UFM<br>
+**Stack** — Python (FastAPI, pytest, uv) · TypeScript (NestJS, Angular, Next.js) · C# / .NET 8 · PostgreSQL · DynamoDB · Redis · AWS · Docker · GitHub Actions · Claude API<br>
+**Languages** — Spanish · English · French · from 🇬🇹 Guatemala, based in 🇪🇸 Madrid
 
 ### Selected work
 
@@ -42,4 +42,4 @@ Each repo has the agent, its eval suite (offline tests run in CI; the full suite
 
 ---
 
-<sub>📫 keneth.r2studio@gmail.com · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
+<sub>📫 keneth.r2studio@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/keneth-ruiz-9b10241b0/) · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
