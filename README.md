@@ -42,4 +42,4 @@ Each repo has the agent, its eval suite (offline tests run in CI; the full suite
 
 ---
 
-<sub>📫 keneth.r2studio@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/keneth-ruiz-9b10241b0/) · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
+<sub>📫 keneth.r2studio@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/keneth-ruiz-9b10241b0/) · 📄 [CV](https://kenethruizgtz.github.io/keneth-ruiz-cv.pdf) · 🌐 [kenethruizgtz.github.io](https://kenethruizgtz.github.io) · This README and the board above rebuild themselves from each project's results with a [GitHub Action](.github/workflows/build.yml).</sub>
