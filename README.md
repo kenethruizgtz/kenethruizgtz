@@ -36,7 +36,7 @@ Each repo has the agent, its eval suite (offline tests run in CI; the full suite
 
 <!-- notes starts -->
 - [The model never needs the DNI](https://kenethruizgtz.github.io/notes/pii-placeholders/) — 2026-12-19
-- [Half my failing evals were my fault](https://kenethruizgtz.github.io/notes/fix-the-test/) — 2026-12-18
+- [53 of 58 eval failures were fixed outside the prompt](https://kenethruizgtz.github.io/notes/fix-the-test/) — 2026-12-18
 - [Put the policy in code, not in the prompt](https://kenethruizgtz.github.io/notes/policy-in-code/) — 2026-12-16
 <!-- notes ends -->
 
