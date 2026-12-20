@@ -53,7 +53,8 @@ def load_runs() -> list[dict]:
 
 
 def render_svg(runs: list[dict]) -> str:
-    cell, gap, left, right, top, row_h = 9, 3, 236, 70, 64, 30
+    cell, gap, right, top, row_h = 9, 3, 70, 64, 30
+    left = 24 + max(len(r["title"]) for r in runs) * 8 + 18
     per_row = max(r["total"] for r in runs)
     width = left + per_row * (cell + gap) + right
     height = top + len(runs) * row_h + 34

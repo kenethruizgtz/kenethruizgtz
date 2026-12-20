@@ -4,8 +4,8 @@
 
 I build **LLM agents that are allowed to touch real operations** — insurance claims, supplier invoices, collections, returns, retention. The model talks; code decides anything that costs money or can't be undone; a human owns the exceptions. Every agent ships with an eval suite, and I publish all of it: **[kenethruizgtz.github.io](https://kenethruizgtz.github.io)** has every case and every transcript.
 
-**Now** — Master's in Applied AI at UC3M · Software engineer at BGame Studios
-**Stack** — Python (FastAPI, pytest, uv) · TypeScript (Node, Fastify, Next.js) · Postgres + pgvector · Redis / BullMQ · Claude API · Docker · GitHub Actions
+**Now** — Master's in Applied AI at UC3M · Software engineer at BGame Studios<br>
+**Stack** — Python (FastAPI, pytest, uv) · TypeScript (Node, Fastify, Next.js) · Postgres + pgvector · Redis / BullMQ · Claude API · Docker · GitHub Actions<br>
 **Languages** — Spanish · English · from 🇬🇹 Guatemala, based in 🇪🇸 Madrid
 
 ### Selected work
