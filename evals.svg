@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="938" height="358" viewBox="0 0 938 358" role="img" aria-label="Test results: 210 of 210 cases passing across 8 agents">
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="358" viewBox="0 0 938 358" role="img" aria-label="Test results: 213 of 213 cases passing across 8 agents">
 <style>text{font-family:'Helvetica Neue',Arial,sans-serif}.t{fill:#f1f1ef;font-size:14px}.m{fill:#9b9b98;font-size:12px}.s{fill:#f1f1ef;font-size:15px;font-weight:700}.h{fill:#f1f1ef;font-size:18px;font-weight:800}</style>
 <rect width="938" height="358" fill="#111111"/>
 <rect width="938" height="8" fill="#e4002b"/>
 <text x="28" y="46" class="h">Every square is one test case</text>
-<text x="910" y="46" class="s" text-anchor="end">210/210 pass</text>
+<text x="910" y="46" class="s" text-anchor="end">213/213 pass</text>
 <text x="28" y="88" class="t">Insurance claims</text>
 <rect x="204" y="78" width="10" height="10" fill="#f1f1ef"/>
 <rect x="217" y="78" width="10" height="10" fill="#f1f1ef"/>
@@ -141,7 +141,10 @@
 <rect x="555" y="168" width="10" height="10" fill="#f1f1ef"/>
 <rect x="568" y="168" width="10" height="10" fill="#f1f1ef"/>
 <rect x="581" y="168" width="10" height="10" fill="#f1f1ef"/>
-<text x="910" y="178" class="s" text-anchor="end">30/30</text>
+<rect x="594" y="168" width="10" height="10" fill="#f1f1ef"/>
+<rect x="607" y="168" width="10" height="10" fill="#f1f1ef"/>
+<rect x="620" y="168" width="10" height="10" fill="#f1f1ef"/>
+<text x="910" y="178" class="s" text-anchor="end">33/33</text>
 <text x="28" y="208" class="t">Fashion returns</text>
 <rect x="204" y="198" width="10" height="10" fill="#f1f1ef"/>
 <rect x="217" y="198" width="10" height="10" fill="#f1f1ef"/>
@@ -230,5 +233,5 @@
 <rect x="373" y="288" width="10" height="10" fill="#f1f1ef"/>
 <rect x="386" y="288" width="10" height="10" fill="#f1f1ef"/>
 <text x="910" y="298" class="s" text-anchor="end">15/15</text>
-<text x="28" y="338" class="m">Read from each repo's results file. Latest test run 2026-12-14. Red means failing.</text>
+<text x="28" y="338" class="m">Read from each repo's results file. Latest test run 2026-12-21. Red means failing.</text>
 </svg>
