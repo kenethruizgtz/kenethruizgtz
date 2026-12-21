@@ -92,7 +92,7 @@ def render_table(runs: list[dict]) -> str:
     for r in runs:
         f, page = r["first"], f'{SITE}/work/{r["slug"]}/'
         cells.append(
-            f'<td width="50%" valign="top"><a href="{page}"><img src="{SITE}/shots/{r["slug"]}-sm.jpg" '
+            f'<td width="50%" valign="top"><a href="{page}"><img src="{SITE}/cards/{r["slug"]}.png" '
             f'alt="{escape(r["title"])} demo" width="100%"></a><br>'
             f'<b><a href="{page}">{escape(r["title"])}</a></b><br>'
             f'First run {f[0]}/{f[1]}, now <b>{r["passed"]}/{r["total"]}</b> · '
